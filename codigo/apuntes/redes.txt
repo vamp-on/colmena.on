@@ -1,0 +1,3 @@
+Redes, clase de practica.
+HTTP usa el puerto 80. HTTPS usa el puerto 443 y cifra la conexion con TLS.
+SSH usa el puerto 22.
